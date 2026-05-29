@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogos de terror</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="hero">
+      <!-- overlay -->
+      <div class="overlay"></div>
+
+      <div id="loader">
+        <div class="spinner"></div>
+      </div>
+
+      <!-- menu -->
+      <header class="navbar">
+        <ul class="menu">
+          <li><a href="">INÍCIO</a></li>
+          <li><a href="">TERROR</a></li>
+          <li><a href="">JOGOS</a></li>
+        </ul>
+      </header>
+
+      <!-- conteúdo -->
+      <div class="hero-content">
+        <h1>COMEÇA AQUI</h1>
+
+        <p>Sua pior noite começa agora.</p>
+
+        <button>JOGAR AGORA</button>
+      </div>
+
+      <img src="" class="ghost" />
+    </section>
+
+    <section class="carrossel">
+      <input type="radio" name="slide" id="slide1" checked />
+      <input type="radio" name="slide" id="slide2" />
+
+      <h2>Jogos de Terror</h2>
+
+      <div class="container-carrossel">
+        <!-- SETA ESQUERDA -->
+        <label for="slide1" class="seta esquerda"> ❮ </label>
+
+        <!-- SLIDER -->
+        <div class="slider">
+          <div class="slides">
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/Phasmophobia.jpg" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img
+                  src="img/AMONG ASHES - PC Demo Review _ Horror Cult Films.jpg"
+                />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img
+                  src="img/Revisión_ CAPTURED 2 - Terror analógico que atrapa en un pasillo sin salida.jpg"
+                />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/mr Scarletella homicipher.jpg" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/PARTE FINAL SILENT HILL F GAMEPLAY EN PS5.jpg" />
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-inner">
+                <img
+                  src="img/Resident Evil 7 Will Not Feature Microtransactions.jpg"
+                />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/Outlast.jpg" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/Fatal Frame II Remake announced.jpg" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/Pacify.jpg" />
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-inner">
+                <img src="img/Until-Dawn2.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SETA DIREITA -->
+        <label for="slide2" class="seta direita"> ❯ </label>
+      </div>
+    </section>
+  </body>
+</html>

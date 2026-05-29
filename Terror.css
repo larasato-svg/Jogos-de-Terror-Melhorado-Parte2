@@ -1,0 +1,519 @@
+body {
+  margin: 0;
+  height: 100vh;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+   background:
+    radial-gradient(circle at top, rgba(120,0,0,0.5), transparent 40%),
+    radial-gradient(circle at bottom, rgba(255,0,0,0.15), transparent 30%),
+    linear-gradient(
+      160deg,
+      #000000,
+      #0a0000,
+      #220000,
+      #3b0000,
+      #000000
+    );
+
+  background-attachment: fixed;
+
+  min-height: 100vh;
+
+  font-family: 'Poppins', sans-serif;
+
+  color: white;
+}
+
+
+
+
+.categorias-terror{
+    width: 100%;
+
+    
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    height: auto;
+
+     padding: 120px 0 10px;
+
+    position: relative;
+
+     margin-bottom: 100px;
+}
+
+/* TÍTULO */
+
+.titulo-categoria{
+    color: white;
+
+    font-size: 32px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 30px;
+
+    text-shadow: 0 0 15px red;
+}
+
+/* ÁREA DO CARROSSEL */
+
+.carrossel-categorias{
+    width: 100%;
+    overflow: hidden;
+
+    position: relative;
+}
+
+/* SLIDES */
+
+.slides-categorias{
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    width: max-content;
+
+    animation: carrosselGenero 12s linear infinite alternate;
+}
+
+/* CARDS */
+
+.card-categoria{
+    width: 240px;
+    height: 140px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    flex-shrink: 0;
+
+    border: 1px solid rgba(255,0,0,0.3);
+
+    transition: 0.4s;
+
+    cursor: pointer;
+}
+
+/* HOVER */
+
+.card-categoria:hover{
+    transform: scale(1.05);
+
+    box-shadow:
+    0 0 15px red,
+    0 0 30px rgba(255,0,0,0.4);
+}
+
+/* IMAGEM */
+
+.card-categoria img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+/* ESCURECIMENTO */
+
+.overlay{
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.95),
+        rgba(0,0,0,0.2),
+        transparent
+    );
+}
+
+/* TEXOS */
+
+.conteudo-card{
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+
+    z-index: 2;
+}
+
+.conteudo-card h2{
+    color: #ff1e1e;
+
+    font-size: 18px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 5px;
+
+    text-shadow: 0 0 8px red;
+}
+
+.conteudo-card p{
+    color: white;
+
+    font-size: 11px;
+
+    opacity: 0.8;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes carrosselGenero {
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-780px);
+    }
+
+}
+
+
+
+/* ========================= */
+/* SEÇÕES */
+/* ========================= */
+
+.Seção-Escuridão,
+.Seção-Sobrevivência,
+.Seção-Medo-Psicológico,
+.Seção-Perseguição,
+.Seção-Multi-Player{
+
+    width: 100%;
+
+    padding: 45px 0;
+
+    position: relative;
+}
+
+/* ========================= */
+/* TÍTULOS */
+/* ========================= */
+
+.Título-Seção-Ecuridão,
+.Título-Seção-Sobrevivência,
+.Título-Seção-Medo-Psicológico,
+.Título-Seção-Perseguição,
+.Título-Seção-Multi-Player{
+
+    position: relative;
+
+    width: fit-content;
+
+    color: white;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    margin-left: 80px;
+
+    margin-bottom: 28px;
+
+    padding-left: 22px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    text-shadow:
+    0 0 10px rgba(255,0,0,0.5),
+    0 0 25px rgba(255,0,0,0.3);
+
+    transition: 0.4s ease;
+}
+
+/* LINHA VERMELHA */
+
+.Título-Seção-Ecuridão::before,
+.Título-Seção-Sobrevivência::before,
+.Título-Seção-Medo-Psicológico::before,
+.Título-Seção-Perseguição::before,
+.Título-Seção-Multi-Player::before{
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 5px;
+    height: 85%;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        to bottom,
+        red,
+        darkred,
+        transparent
+    );
+
+    box-shadow:
+    0 0 12px red,
+    0 0 30px rgba(255,0,0,0.4);
+}
+
+/* ========================= */
+/* CONTAINER PRINCIPAL */
+/* ========================= */
+
+.galeria-horizontal {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 24px;
+
+    padding: 35px;
+
+    max-width: 92%;
+
+    margin: 0 auto 50px;
+
+    border-radius: 35px;
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(20,0,0,0.80),
+        rgba(60,0,0,0.45),
+        rgba(10,0,0,0.80)
+    );
+
+    backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 25px rgba(255,0,0,0.15),
+    inset 0 0 40px rgba(255,255,255,0.03);
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+/* EFEITO INTERNO */
+
+.galeria-horizontal::before{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+    radial-gradient(
+        circle at top,
+        rgba(255,0,0,0.15),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+/* ========================= */
+/* IMAGENS */
+/* ========================= */
+
+.galeria-horizontal img {
+
+    width: 240px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.5);
+
+    filter:
+    brightness(0.78)
+    contrast(1.05)
+    saturate(1.2);
+
+    transition:
+    transform 0.45s ease,
+    filter 0.45s ease,
+    box-shadow 0.45s ease;
+
+    animation: slideUp 1s ease-out backwards;
+
+    position: relative;
+}
+
+/* ========================= */
+/* HOVER */
+/* ========================= */
+
+.galeria-horizontal img:hover {
+
+    transform:
+    translateY(-12px)
+    scale(1.04);
+
+    filter:
+    brightness(1)
+    contrast(1.1)
+    saturate(1.35);
+
+    box-shadow:
+    0 0 20px rgba(255,0,0,0.6),
+    0 0 40px rgba(255,0,0,0.3);
+
+    cursor: pointer;
+}
+
+/* ========================= */
+/* ANIMAÇÃO */
+/* ========================= */
+
+.galeria-horizontal img:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.galeria-horizontal img:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.galeria-horizontal img:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.galeria-horizontal img:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.galeria-horizontal img:nth-child(5) {
+    animation-delay: 1s;
+}
+
+.galeria-horizontal img:nth-child(6) {
+    animation-delay: 1.2s;
+}
+
+/* ========================= */
+/* ANIMAÇÃO SLIDE */
+/* ========================= */
+
+@keyframes slideUp {
+
+    from{
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+/* BOTÃO VOLTAR AO TOPO */
+
+.seta-topo{
+    position: fixed;
+
+    left: 60px;
+    top: 50px;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background:
+    linear-gradient(
+        145deg,
+        #1a0000,
+        #5c0000,
+        #120000
+    );
+
+    border: 2px solid rgba(255,0,0,0.6);
+
+    color: #ff2b2b;
+
+    font-size: 30px;
+
+    text-decoration: none;
+
+    box-shadow:
+    0 0 12px rgba(255,0,0,0.6),
+    0 0 25px rgba(255,0,0,0.4);
+
+    z-index: 999;
+
+    transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+/* HOVER */
+
+.seta-topo:hover{
+    transform: translateY(-8px) scale(1.08);
+
+    background:
+    linear-gradient(
+        145deg,
+        #300000,
+        #a00000,
+        #1a0000
+    );
+
+    box-shadow:
+    0 0 18px red,
+    0 0 35px rgba(255,0,0,0.8),
+    0 0 55px rgba(255,0,0,0.5);
+}
+
+/* CLIQUE */
+
+.seta-topo:active{
+    transform: scale(0.95);
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
